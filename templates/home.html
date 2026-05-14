@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student CRUD App</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      padding:40px;
+    }
+
+    .container{
+      max-width:900px;
+      margin:auto;
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:30px;
+      color:#222;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      margin-bottom:30px;
+    }
+
+    .form-group{
+      margin-bottom:18px;
+    }
+
+    label{
+      display:block;
+      margin-bottom:6px;
+      font-weight:600;
+      color:#333;
+    }
+
+    input{
+      width:100%;
+      padding:12px;
+      border:1px solid #ddd;
+      border-radius:8px;
+      outline:none;
+    }
+
+    input:focus{
+      border-color:#4f46e5;
+    }
+
+    .btn{
+      padding:12px 20px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+    }
+
+    .btn-primary{
+      background:#4f46e5;
+      color:white;
+    }
+
+    .btn-edit{
+      background:#f59e0b;
+      color:white;
+      margin-right:8px;
+    }
+
+    .btn-delete{
+      background:#ef4444;
+      color:white;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+    }
+
+    table th,
+    table td{
+      padding:14px;
+      border-bottom:1px solid #eee;
+      text-align:left;
+    }
+
+    table th{
+      background:#f8fafc;
+      color:#444;
+    }
+
+    tr:hover{
+      background:#f9fafb;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Student CRUD Project</h1>
+
+    <!-- Create Form -->
+    <div class="card">
+      <form>
+
+        <div class="form-group">
+          <label>Student Name</label>
+          <input type="text" placeholder="Enter student name">
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="Enter email">
+        </div>
+
+        <div class="form-group">
+          <label>Department</label>
+          <input type="text" placeholder="Enter department">
+        </div>
+
+        <button class="btn btn-primary">
+          Add Student
+        </button>
+
+      </form>
+    </div>
+
+    <!-- Student Table -->
+    <div class="card">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>1</td>
+            <td>Dip Saha</td>
+            <td>dip@gmail.com</td>
+            <td>CSE</td>
+
+            <td>
+              <button class="btn btn-edit">
+                Edit
+              </button>
+
+              <button class="btn btn-delete">
+                Delete
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td>John Doe</td>
+            <td>john@gmail.com</td>
+            <td>EEE</td>
+
+            <td>
+              <button class="btn btn-edit">
+                Edit
+              </button>
+
+              <button class="btn btn-delete">
+                Delete
+              </button>
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
